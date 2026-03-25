@@ -1,8 +1,15 @@
-function App() {
+import { Body } from "./components/Body";
+import Header from "./components/Header";
+import { Provider } from "react-redux";
+import store from "./utils/store";
 
+function App() {
   return (
-    <><h1 className="text-3xl font-bold text-yellow-500">This is a youtube app that is being build from a space of enormous doubt and lack of confidence but I am going to work on it anyways</h1></>
-  )
+    <Provider store={store}>
+      <Header />
+      <Body />
+    </Provider>
+  );
 }
 
-export default App
+export default App;
