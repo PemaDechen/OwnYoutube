@@ -7,8 +7,11 @@ const appSlice = createSlice({
     videoList: [],
   },
   reducers: {
-    toggleMenu: (state, payload) => {
+    toggleMenu: (state, action) => {
       state.isMenuOpen = !state.isMenuOpen;
+    },
+    closeMenu: (state, action) => {
+      state.isMenuOpen = false;
     },
     addVideosList: (state, action) => {
       state.videoList = action?.payload;
@@ -17,4 +20,4 @@ const appSlice = createSlice({
 });
 
 export default appSlice.reducer;
-export const { toggleMenu, addVideosList } = appSlice.actions;
+export const { toggleMenu, closeMenu, addVideosList } = appSlice.actions;
