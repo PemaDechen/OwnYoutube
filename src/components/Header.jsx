@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { toggleMenu } from "../utils/appSlice";
 import { YOUTUBE_SEARCH_SUGGESTION } from "../utils/constant";
@@ -60,9 +60,6 @@ const Header = () => {
     console.log("It is clicked");
   };
 
-  useEffect(() => {
-    console.log("searchCache updated:", searchCache);
-  }, [searchCache]);
 
   return (
     <div className="grid grid-flow-col p-5 m-2 shadow-lg   ">
